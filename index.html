@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhi Bites Cafe & Restaurant - Menu</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        maroon: {
+                            DEFAULT: '#7A1215',
+                            dark: '#540B0E'
+                        },
+                        gold: {
+                            light: '#FDE047',
+                            DEFAULT: '#FACC15',
+                            dark: '#EAB308'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hide scrollbar for category pills */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            background-color: #7A1215;
+            background-image: radial-gradient(circle at top center, #8a1417 0%, #540B0E 100%);
+            background-attachment: fixed;
+        }
+        .gold-border {
+            border-image: linear-gradient(to right, #b48a36, #fceabf, #b48a36) 1;
+        }
+    </style>
+</head>
+<body class="text-white antialiased pb-28 font-sans selection:bg-gold selection:text-maroon">
+
+    <div class="max-w-2xl mx-auto px-4 py-6 sm:py-10">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-10 border-b-2 border-gold-dark/40 pb-8 relative">
+            <!-- 100% Veg Badge -->
+            <div class="inline-flex items-center gap-1.5 bg-green-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 border border-green-400 shadow-[0_0_10px_rgba(22,163,74,0.5)]">
+                <span class="w-2.5 h-2.5 bg-white rounded-full inline-block"></span>
+                100% Veg
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-gold tracking-wider font-serif drop-shadow-lg mb-2">
+                DELHI BITES
+            </h1>
+            <p class="text-lg sm:text-xl text-white font-medium tracking-[0.2em] uppercase">
+                Cafe & Restaurant
+            </p>
+
+            <div class="mt-5 space-y-1 text-sm text-gray-200 bg-black/20 p-4 rounded-xl border border-white/10">
+                <p><i class="fa-solid fa-location-dot text-gold mr-1.5"></i> Shop No- F 228/2, Lado Sarai Shiv Mandir,</p>
+                <p>Mother Dairy, New Delhi- 110030</p>
+                <div class="w-16 h-[1px] bg-gold-dark/50 mx-auto my-2"></div>
+                <p class="text-gold-light font-medium"><i class="fa-solid fa-motorcycle mr-1.5"></i> Free Delivery Under 3 Km (Min. ₹250)</p>
+            </div>
+        </header>
+
+        <!-- Sticky Category Navigation -->
+        <div class="sticky top-0 z-40 bg-maroon-dark/95 backdrop-blur-sm shadow-md border-y border-gold/30 -mx-4 px-4 py-3 mb-8">
+            <nav class="overflow-x-auto no-scrollbar flex gap-3 whitespace-nowrap snap-x">
+                <a href="#momos" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Momos</a>
+                <a href="#chinese" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Chinese & Snacks</a>
+                <a href="#tandoori" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Tandoori & Chaap</a>
+                <a href="#main-course" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Veg Main Course</a>
+                <a href="#rice-breads" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Rice & Breads</a>
+                <a href="#thali-combos" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Thali & Combos</a>
+                <a href="#beverages" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Beverages</a>
+                <a href="#soup-chai" class="snap-start bg-black/40 text-gold-light border border-gold/40 px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-gold hover:text-maroon-dark transition-colors">Soup & Chai</a>
+            </nav>
+        </div>
+
+        <!-- Menu Content -->
+        <main class="space-y-10">
+
+            <!-- MOMOS SECTION -->
+            <section id="momos" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Momos <span class="text-sm normal-case tracking-normal opacity-80">(H / F)</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Steam -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Steam momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹50 / 90</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹50 / 90</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹60 / 100</span></li>
+                        </ul>
+                    </div>
+                    <!-- Fry -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Fry momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹60 / 100</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹60 / 100</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹70 / 110</span></li>
+                        </ul>
+                    </div>
+                    <!-- Kurkure -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Kurkure momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹70 / 130</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹70 / 130</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹80 / 150</span></li>
+                        </ul>
+                    </div>
+                    <!-- Gravy -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Gravy momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹90 / 160</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹90 / 160</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹110 / 170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Cheese -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Cheese momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹80 / 140</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹80 / 140</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹100 / 170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Chilli -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Chilli momos</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹90 / 150</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹90 / 150</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹100 / 170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Tandoori -->
+                    <div class="sm:col-span-2">
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Tandoori momos <span class="text-xs text-white/70 font-normal">(Full Only)</span></h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base grid grid-cols-1 sm:grid-cols-2 gap-x-8">
+                            <li class="flex justify-between"><span>Veg momos</span> <span class="text-gold font-semibold">₹160</span></li>
+                            <li class="flex justify-between"><span>Soya momos</span> <span class="text-gold font-semibold">₹160</span></li>
+                            <li class="flex justify-between"><span>Paneer momos</span> <span class="text-gold font-semibold">₹170</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CHINESE & SNACKS SECTION -->
+            <section id="chinese" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Chinese & Snacks <span class="text-sm normal-case tracking-normal opacity-80">(H / F)</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- French Fries -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">French Fries</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Plain</span> <span class="text-gold font-semibold">₹60 / 90</span></li>
+                            <li class="flex justify-between"><span>Peri Peri</span> <span class="text-gold font-semibold">₹80 / 110</span></li>
+                            <li class="flex justify-between"><span>Chilli Cheese</span> <span class="text-gold font-semibold">₹100 / 150</span></li>
+                        </ul>
+                    </div>
+                    <!-- Chilli Potato -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Chilli Potato</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Plain</span> <span class="text-gold font-semibold">₹80 / 130</span></li>
+                            <li class="flex justify-between"><span>Honey Chilli Potato</span> <span class="text-gold font-semibold">₹110 / 170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Fried Rice -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Fried Rice</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg</span> <span class="text-gold font-semibold">₹90 / 150</span></li>
+                            <li class="flex justify-between"><span>Paneer</span> <span class="text-gold font-semibold">₹110 / 170</span></li>
+                            <li class="flex justify-between"><span>Chilli Garlic</span> <span class="text-gold font-semibold">₹100 / 160</span></li>
+                        </ul>
+                    </div>
+                    <!-- Noodles -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Noodles</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg</span> <span class="text-gold font-semibold">₹80 / 110</span></li>
+                            <li class="flex justify-between"><span>Paneer</span> <span class="text-gold font-semibold">₹100 / 150</span></li>
+                            <li class="flex justify-between"><span>Hakka</span> <span class="text-gold font-semibold">₹100 / 150</span></li>
+                            <li class="flex justify-between"><span>Singapore</span> <span class="text-gold font-semibold">₹110 / 170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Pav Bhaji -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Pav Bhaji</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg</span> <span class="text-gold font-semibold">₹90</span></li>
+                            <li class="flex justify-between"><span>Paneer</span> <span class="text-gold font-semibold">₹110</span></li>
+                        </ul>
+                    </div>
+                    <!-- Burger -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Burger <span class="text-xs text-white/70 font-normal">(Add Cheese ₹10 Extra)</span></h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg</span> <span class="text-gold font-semibold">₹50</span></li>
+                            <li class="flex justify-between"><span>Paneer</span> <span class="text-gold font-semibold">₹60</span></li>
+                            <li class="flex justify-between"><span>Momo</span> <span class="text-gold font-semibold">₹50</span></li>
+                        </ul>
+                    </div>
+                    <!-- Rolls -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Rolls</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg Spring</span> <span class="text-gold font-semibold">₹90</span></li>
+                            <li class="flex justify-between"><span>Paneer Spring</span> <span class="text-gold font-semibold">₹110</span></li>
+                            <li class="flex justify-between"><span>Veg Kathi</span> <span class="text-gold font-semibold">₹110</span></li>
+                            <li class="flex justify-between"><span>Paneer Kathi</span> <span class="text-gold font-semibold">₹140</span></li>
+                        </ul>
+                    </div>
+                    <!-- Chilli Special -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Chilli Special</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Mushroom</span> <span class="text-gold font-semibold">₹130 / 210</span></li>
+                            <li class="flex justify-between"><span>Paneer</span> <span class="text-gold font-semibold">₹110 / 170</span></li>
+                            <li class="flex justify-between"><span>Chaap</span> <span class="text-gold font-semibold">₹90 / 130</span></li>
+                            <li class="flex justify-between"><span>Veg Manchurian</span> <span class="text-gold font-semibold">₹90 / 130</span></li>
+                        </ul>
+                    </div>
+                    <!-- Pasta -->
+                    <div class="sm:col-span-2">
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Pasta</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base grid grid-cols-1 sm:grid-cols-2 gap-x-8">
+                            <li class="flex justify-between"><span>Cheese</span> <span class="text-gold font-semibold">₹150 / 240</span></li>
+                            <li class="flex justify-between"><span>Red Sauce</span> <span class="text-gold font-semibold">₹130 / 210</span></li>
+                            <li class="flex justify-between"><span>White Sauce</span> <span class="text-gold font-semibold">₹130 / 210</span></li>
+                            <li class="flex justify-between"><span>Chilli Paneer</span> <span class="text-gold font-semibold">₹160 / 290</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TANDOORI & CHAAP SECTION -->
+            <section id="tandoori" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Tandoori & Chaap <span class="text-sm normal-case tracking-normal opacity-80">(H / F)</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Tandoori Chaap -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Tandoori Chaap</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Malai</span> <span class="text-gold font-semibold">₹150 / 250</span></li>
+                            <li class="flex justify-between"><span>Tandoori</span> <span class="text-gold font-semibold">₹130 / 230</span></li>
+                            <li class="flex justify-between"><span>Afghani</span> <span class="text-gold font-semibold">₹150 / 250</span></li>
+                            <li class="flex justify-between"><span>Hariyali</span> <span class="text-gold font-semibold">₹130 / 230</span></li>
+                            <li class="flex justify-between"><span>Achari</span> <span class="text-gold font-semibold">₹130 / 230</span></li>
+                        </ul>
+                    </div>
+                    <!-- Tikka -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Tikka</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Tandoori Paneer</span> <span class="text-gold font-semibold">₹170 / 260</span></li>
+                            <li class="flex justify-between"><span>Afghani Paneer</span> <span class="text-gold font-semibold">₹170 / 260</span></li>
+                            <li class="flex justify-between"><span>Hariyali</span> <span class="text-gold font-semibold">₹170 / 260</span></li>
+                            <li class="flex justify-between"><span>Achari</span> <span class="text-gold font-semibold">₹170 / 260</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VEG MAIN COURSE SECTION -->
+            <section id="main-course" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Veg Main Course <span class="text-sm normal-case tracking-normal opacity-80">(H / F)</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Main Course -->
+                    <div class="sm:col-span-2">
+                        <ul class="space-y-1.5 text-sm sm:text-base grid grid-cols-1 sm:grid-cols-2 gap-x-8">
+                            <li class="flex justify-between"><span>Shahi Paneer</span> <span class="text-gold font-semibold">₹150 / 270</span></li>
+                            <li class="flex justify-between"><span>Mater Paneer</span> <span class="text-gold font-semibold">₹140 / 260</span></li>
+                            <li class="flex justify-between"><span>Spe Kadai Paneer</span> <span class="text-gold font-semibold">₹150 / 270</span></li>
+                            <li class="flex justify-between"><span>Paneer Do Pyaza</span> <span class="text-gold font-semibold">₹160 / 280</span></li>
+                            <li class="flex justify-between"><span>Paneer Lababdar</span> <span class="text-gold font-semibold">₹160 / 280</span></li>
+                            <li class="flex justify-between"><span>Soya Chaap Gravy</span> <span class="text-gold font-semibold">₹120 / 230</span></li>
+                            <li class="flex justify-between"><span>Soya Chap Butter Masala</span> <span class="text-gold font-semibold">₹130 / 240</span></li>
+                        </ul>
+                    </div>
+                    <!-- Dal Special -->
+                    <div class="sm:col-span-2 mt-2">
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Dal Special</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base grid grid-cols-1 sm:grid-cols-2 gap-x-8">
+                            <li class="flex justify-between"><span>Dal Tadka</span> <span class="text-gold font-semibold">₹90 / 170</span></li>
+                            <li class="flex justify-between"><span>Dal Makhani</span> <span class="text-gold font-semibold">₹110 / 200</span></li>
+                            <li class="flex justify-between"><span>Mix Dal</span> <span class="text-gold font-semibold">₹100 / 180</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RICE & BREADS SECTION -->
+            <section id="rice-breads" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Rice & Breads
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Rice -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Rice <span class="text-xs text-white/70 font-normal">(H / F)</span></h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Veg Biryani</span> <span class="text-gold font-semibold">₹110 / 200</span></li>
+                            <li class="flex justify-between"><span>Plain Rice</span> <span class="text-gold font-semibold">₹60 / 120</span></li>
+                            <li class="flex justify-between"><span>Jeera Rice</span> <span class="text-gold font-semibold">₹70 / 130</span></li>
+                        </ul>
+                    </div>
+                    <!-- Breads -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Breads</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Tandoori Roti</span> <span class="text-gold font-semibold">₹10 / 12</span></li>
+                            <li class="flex justify-between"><span>Butter Naan</span> <span class="text-gold font-semibold">₹40 / 45</span></li>
+                            <li class="flex justify-between"><span>Aloo Naan</span> <span class="text-gold font-semibold">₹60</span></li>
+                            <li class="flex justify-between"><span>Garlic Naan</span> <span class="text-gold font-semibold">₹65</span></li>
+                            <li class="flex justify-between"><span>Lachha Paratha</span> <span class="text-gold font-semibold">₹50</span></li>
+                            <li class="flex justify-between"><span>Aloo / Onion Paratha</span> <span class="text-gold font-semibold">₹60</span></li>
+                            <li class="flex justify-between"><span>Mix Paratha</span> <span class="text-gold font-semibold">₹75</span></li>
+                            <li class="flex justify-between"><span>Paneer Paratha</span> <span class="text-gold font-semibold">₹80</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- THALI & COMBOS SECTION -->
+            <section id="thali-combos" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Thali & Combos
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Special Thali -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Special Thali</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Student Thali</span> <span class="text-gold font-semibold">₹120</span></li>
+                            <li class="flex justify-between"><span>Delhi Bite Special Thali</span> <span class="text-gold font-semibold">₹170</span></li>
+                        </ul>
+                    </div>
+                    <!-- Rice Combo -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Rice Combo <span class="text-xs text-white/70 font-normal">(H / F)</span></h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Dal Tadka + Rice</span> <span class="text-gold font-semibold">₹90 / 140</span></li>
+                            <li class="flex justify-between"><span>Dal Makhani + Rice</span> <span class="text-gold font-semibold">₹100 / 160</span></li>
+                            <li class="flex justify-between"><span>Mater Paneer + Rice</span> <span class="text-gold font-semibold">₹100 / 160</span></li>
+                            <li class="flex justify-between"><span>Shahi Paneer + Rice</span> <span class="text-gold font-semibold">₹110 / 160</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BEVERAGES SECTION -->
+            <section id="beverages" class="scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 rounded-lg mb-6 shadow-md font-serif uppercase tracking-widest">
+                    Beverages
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Coffee & Shakes -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2">Coffee & Shakes</h3>
+                        <ul class="space-y-1.5 text-sm sm:text-base">
+                            <li class="flex justify-between"><span>Cold Coffee</span> <span class="text-gold font-semibold">₹79</span></li>
+                            <li class="flex justify-between"><span>Chocolate Shake</span> <span class="text-gold font-semibold">₹89</span></li>
+                            <li class="flex justify-between"><span>Butter Scotch</span> <span class="text-gold font-semibold">₹89</span></li>
+                            <li class="flex justify-between"><span>Oreo Shake</span> <span class="text-gold font-semibold">₹109</span></li>
+                        </ul>
+                    </div>
+                    <!-- Note -->
+                    <div class="flex items-center justify-center bg-black/20 p-4 rounded-xl border border-white/10 h-full mt-4 sm:mt-0">
+                        <p class="text-center text-gold-light font-medium"><i class="fa-solid fa-bottle-water mr-2"></i> Note: Water & Cold Drinks Available Here</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SPECIAL DESI CHAI & SOUP SECTION -->
+            <section id="soup-chai" class="pb-10 scroll-mt-20">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-maroon bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark py-2.5 px-2 rounded-lg mb-6 shadow-md font-serif uppercase tracking-wider">
+                    Special Desi Chai & Soup
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    <!-- Soup -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2 flex justify-between items-center">
+                            <span>Soup</span>
+                            <span class="text-xs text-white/80 font-normal">(H / F)</span>
+                        </h3>
+                        <ul class="space-y-2 text-sm sm:text-base">
+                            <li class="flex justify-between gap-3">
+                                <span>Veg Manchow & Hot Sour Soup</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹39 / 59</span>
+                            </li>
+                            <li class="flex justify-between gap-3">
+                                <span>Veg Manchow Soup with Momos Combo</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹79 / 119</span>
+                            </li>
+                            <li class="flex justify-between gap-3">
+                                <span>Veg Manchow Soup with Noodles Combo</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹99 / 149</span>
+                            </li>
+                            <li class="flex justify-between gap-3">
+                                <span>Veg Manchow Soup with Kurkure Momos Combo</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹99 / 149</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tea / Coffee -->
+                    <div>
+                        <h3 class="text-lg font-bold text-gold border-b border-gold/30 pb-1 mb-2 flex justify-between items-center">
+                            <span>Tea / Coffee</span>
+                            <span class="text-xs text-white/80 font-normal">(S / M)</span>
+                        </h3>
+                        <ul class="space-y-2 text-sm sm:text-base">
+                            <li class="flex justify-between gap-3">
+                                <span>Delhi Bites Special Desi Chai</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹30 / 50</span>
+                            </li>
+                            <li class="flex justify-between gap-3">
+                                <span>Delhi Bites Special Hot Coffee</span>
+                                <span class="text-gold font-semibold whitespace-nowrap">₹59 / 99</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Bottom Sticky Contact Bar -->
+    <div class="fixed bottom-0 left-0 w-full z-50 bg-maroon-dark border-t border-gold-dark/40 p-3 sm:p-4 shadow-[0_-4px_15px_rgba(0,0,0,0.5)]">
+        <div class="max-w-2xl mx-auto flex gap-3">
+            <a href="tel:9625290912" class="flex-1 bg-white text-maroon-dark hover:bg-gray-100 font-bold py-3 px-2 rounded-xl flex items-center justify-center gap-2 text-sm sm:text-base shadow-lg transition-colors">
+                <i class="fa-solid fa-phone-volume animate-pulse"></i> Call Now
+            </a>
+            <a href="https://wa.me/919625290912" target="_blank" class="flex-1 bg-[#25D366] text-white hover:bg-[#20bd5a] font-bold py-3 px-2 rounded-xl flex items-center justify-center gap-2 text-sm sm:text-base shadow-lg transition-colors">
+                <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
